@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkdsapp=self.rspackChunkdsapp||[]).push([[6332],{967(s,e,a){a.d(e,{createPacketServices:()=>p.$});var p=a(2012);a(7127)}}]);
