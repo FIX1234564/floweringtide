@@ -1,0 +1,1 @@
+"use strict";(self.rspackChunkdsapp=self.rspackChunkdsapp||[]).push([[9261],{5820(s,e,r){r.d(e,{createArchitectureServices:()=>c.S});var c=r(3738);r(7127)}}]);
